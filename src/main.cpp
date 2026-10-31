@@ -77,10 +77,10 @@ int main(int argc, char** argv) {
     std::cout << "Loaded scene with " << scene.triangle_count() << " triangles." << std::endl;
 
     float aspect = static_cast<float>(opts.width) / static_cast<float>(opts.height);
-    srt::Vec3 look_from(0.55f, 0.35f, 2.85f);
-    srt::Vec3 look_at(0.0f, 0.05f, 0.15f);
+    srt::Vec3 look_from(0.75f, 0.32f, 3.65f);
+    srt::Vec3 look_at(0.0f, 0.02f, 0.10f);
     srt::Camera camera(look_from, look_at, srt::Vec3(0.0f, 1.0f, 0.0f),
-                       38.0f, aspect, 0.025f, (look_from - look_at).length());
+                       38.0f, aspect, 0.02f, (look_from - look_at).length());
 
     srt::PathTracer tracer(opts.width, opts.height, opts.max_depth);
 
